@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/walton_hire_policy_100_questions.html"
+    }
+  ]
+}
